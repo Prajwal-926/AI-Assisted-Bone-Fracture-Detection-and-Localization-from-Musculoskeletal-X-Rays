@@ -1,0 +1,2 @@
+# AI-Assisted-Bone-Fracture-Detection-and-Localization-from-Musculoskeletal-X-Rays
+This project builds and evaluates a two-stage fracture screening prototype on the public FracAtlas dataset. An ensemble of ResNet50 and EfficientNet-B0 classifies each X ray as fractured or normal, a YOLOv8s detector suggests fracture regions, Grad-CAM heatmaps show where classifier looked, and a Streamlit web application ties the parts together
